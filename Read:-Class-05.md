@@ -8,4 +8,7 @@ Each of these tasks required its own program or command: one to change directori
 1. What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
    * A relative path is a path that is relative to the current working directory. An absolute path is a path that specifies the complete path to a file or directory from the root directory. Starting a path with a tilde (~) character indicates that the path is relative to the user's home directory, while starting a path with a slash (/) character indicates an absolute path from the root directory.
 1. Explain what Linux is, using anything except English.
-   * Linux is a computer operating system that is based on the Unix operating system, and is known for its stability, security, and flexibility. It is open source software, which means that its source code is freely available and can be modified and redistributed by anyone. Linux is used in a wide variety of applications, including servers, desktop computers, mobile devices, and embedded systems.
+   * لینکس ایک مفت، کھلے سورس اور قابل ترمیم کمپیوٹر اپریٹنگ سسٹم ہے جو بہت سارے آلات کے لئے دستیاب ہے۔ یہ سسٹم زیادہ تر سرور اور سافٹ ویئر ڈویلپرز کی مشہوری حاصل کر چکا ہے۔ لینکس کی خصوصیات میں شامل ہیں: قابلیت کسی بھی شکل میں ترمیم، بہترین امن کی حفاظت، مستحکمی، اور قابلیت حیاتی اہمیت کے لیے بڑھیا سماجی حمایت۔
+
+
+
