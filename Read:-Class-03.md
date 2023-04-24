@@ -1,4 +1,4 @@
-# Read: Class 3
+# Read: Class 03
 
 1. What is the BIOS?
 * The Basic Input/Output System, or BIOS, is a small piece of software that is already on a computer's motherboard. It is in charge of a computer's most basic functions and acts as a link between the computer's hardware and software.
